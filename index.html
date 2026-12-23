@@ -668,11 +668,207 @@
     }
     .hidden { display: none !important; }
 
+    /* Exam Hub Banner & Modals */
+    .hub-exam-bar {
+      margin-top: 16px;
+      padding: 15px 18px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.16), rgba(245, 158, 11, 0.12));
+      border: 1.5px solid rgba(99, 102, 241, 0.45);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .hub-exam-bar h3 {
+      margin: 0 0 3px;
+      font-size: 16px;
+      color: var(--text);
+    }
+    .hub-exam-bar p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 250;
+      background: rgba(10, 14, 22, 0.78);
+      backdrop-filter: blur(4px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px 14px;
+      overflow-y: auto;
+    }
+    .modal-card {
+      width: min(95vw, 720px);
+      max-height: 90dvh;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.6);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .modal-head {
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .modal-head h2 { margin: 0; font-size: 19px; color: var(--text); }
+    .modal-body {
+      padding: 18px 22px;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .modal-foot {
+      padding: 14px 22px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 10px;
+      background: rgba(18, 23, 34, 0.45);
+    }
+    .exam-field { display: flex; flex-direction: column; gap: 7px; }
+    .exam-field label {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .exam-select {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 14px;
+      font-weight: 600;
+      outline: none;
+    }
+    .exam-pill-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .exam-pill-group button {
+      background: var(--surface-2);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 8px 13px;
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    .exam-pill-group button.active-opt {
+      background: var(--indigo);
+      border-color: var(--indigo);
+      color: #fff;
+    }
+    .exam-timer-pill {
+      background: rgba(245, 158, 11, 0.16);
+      border: 1px solid rgba(245, 158, 11, 0.55);
+      color: #fcd34d;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .exam-timer-pill.urgent {
+      background: rgba(239, 68, 68, 0.22);
+      border-color: var(--red);
+      color: #fca5a5;
+    }
+    .exam-summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+      gap: 10px;
+    }
+    .exam-stat-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 12px 14px;
+    }
+    .exam-stat-box .lbl { font-size: 11.5px; color: var(--muted); }
+    .exam-stat-box .val { font-size: 20px; font-weight: 800; color: var(--text); margin-top: 3px; }
+    .exam-review-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .exam-review-item {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .exam-review-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.2px;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .exam-ans-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      font-size: 13px;
+    }
+    .exam-ans-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      line-height: 1.4;
+    }
+    .exam-ans-box small { display: block; color: var(--muted); font-size: 11px; margin-bottom: 3px; }
+    .exam-review-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      align-items: center;
+    }
+    .verdict-pill {
+      padding: 3px 9px;
+      border-radius: 99px;
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+    .verdict-ok { background: rgba(16, 185, 129, 0.16); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.5); }
+    .verdict-bad { background: rgba(239, 68, 68, 0.16); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.5); }
+    .verdict-pending { background: rgba(245, 158, 11, 0.16); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.5); }
+
     /* Responsive Mobile & Tablet */
     @media (max-width: 860px) {
       .hub-grid { grid-template-columns: 1fr; }
       .hub-shell { padding: 20px 16px; }
       .hub-top h1 { font-size: 20px; }
+      .exam-ans-row { grid-template-columns: 1fr; }
+      .exam-select { font-size: 16px; }
       .sidebar {
         position: fixed;
         top: 0;
@@ -711,7 +907,7 @@
     }
 
     @media print {
-      .sidebar, .toolbar, .footer-bar, .drawer-backdrop, #noJsNotice, .hub-overlay { display: none !important; }
+      .sidebar, .toolbar, .footer-bar, .drawer-backdrop, #noJsNotice, .hub-overlay, .modal-overlay { display: none !important; }
       html, body, .app, .main { background: #fff; height: auto; overflow: visible; display: block; }
       .stage-wrap { padding: 0; background: #fff; display: block; }
       .paper-frame { padding: 0; box-shadow: none; border: none; background: #fff; display: block; }
@@ -738,6 +934,84 @@
         <button type="button" class="ui-btn hidden" id="hubCloseBtn" onclick="closeHub()">Resume Study →</button>
       </div>
       <div class="hub-grid" id="hubGrid"></div>
+      <div class="hub-exam-bar">
+        <div>
+          <h3>📝 Spotter Trial Exam Simulator</h3>
+          <p>Timed or untimed practical mock exam across Anatomy, Histology, or both — with automatic grading &amp; self-review.</p>
+        </div>
+        <button type="button" class="ui-btn primary" onclick="openExamModal(true)">Start Trial Exam →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Trial Exam Setup Modal -->
+  <div class="modal-overlay hidden" id="examSetupModal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2>📝 Configure Trial Exam</h2>
+        <button type="button" class="ui-btn mini" onclick="closeExamModal()">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="exam-field">
+          <label for="examScopeSelect">Exam Track / Scope</label>
+          <select id="examScopeSelect" class="exam-select"></select>
+        </div>
+        <div class="exam-field">
+          <label>Number of Questions</label>
+          <div class="exam-pill-group" id="examCountOpts">
+            <button type="button" onclick="setExamCount(15, this)">15 Qs</button>
+            <button type="button" class="active-opt" onclick="setExamCount(30, this)">30 Qs</button>
+            <button type="button" onclick="setExamCount(50, this)">50 Qs</button>
+            <button type="button" onclick="setExamCount(9999, this)">All in Scope</button>
+          </div>
+        </div>
+        <div class="exam-field">
+          <label>Timer Style</label>
+          <div class="exam-pill-group" id="examTimerOpts">
+            <button type="button" class="active-opt" onclick="setExamTimerMode('untimed', this)">Untimed</button>
+            <button type="button" onclick="setExamTimerMode('per30', this)">Spotter: 30s / Q</button>
+            <button type="button" onclick="setExamTimerMode('per60', this)">Spotter: 60s / Q</button>
+            <button type="button" onclick="setExamTimerMode('total15', this)">15 Min Total</button>
+          </div>
+        </div>
+        <div class="exam-field">
+          <label>Question Order</label>
+          <div class="exam-pill-group" id="examOrderOpts">
+            <button type="button" class="active-opt" onclick="setExamShuffled(true, this)">Shuffled (Random)</button>
+            <button type="button" onclick="setExamShuffled(false, this)">Sequential</button>
+          </div>
+        </div>
+      </div>
+      <div class="modal-foot">
+        <button type="button" class="ui-btn" onclick="closeExamModal()">Cancel</button>
+        <button type="button" class="ui-btn primary" id="launchExamBtn" onclick="startTrialExam()">Begin Trial Exam →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Trial Exam Results & Review Modal -->
+  <div class="modal-overlay hidden" id="examResultsModal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2>📊 Trial Exam Score &amp; Answer Key</h2>
+        <button type="button" class="ui-btn mini" onclick="exitExamToStudy()">Close</button>
+      </div>
+      <div class="modal-body">
+        <div class="exam-summary-grid" id="examSummaryGrid"></div>
+        <div class="exam-pill-group" id="examReviewFilterBar">
+          <button type="button" class="active-opt" onclick="setExamReviewFilter('all', this)">All Questions</button>
+          <button type="button" onclick="setExamReviewFilter('missed', this)">Wrong / Unchecked</button>
+          <button type="button" onclick="setExamReviewFilter('correct', this)">Correct</button>
+          <button type="button" onclick="setExamReviewFilter('flagged', this)">Flagged</button>
+        </div>
+        <div class="exam-review-list" id="examReviewList"></div>
+      </div>
+      <div class="modal-foot">
+        <button type="button" class="ui-btn success" id="applyExamCacheBtn" onclick="applyExamToMastery()">Save Score to Cache</button>
+        <button type="button" class="ui-btn warning" id="practiceExamWrongBtn" onclick="practiceExamWrong()">Practice Wrong Qs</button>
+        <button type="button" class="ui-btn" onclick="closeResultsOpenSetup()">New Exam</button>
+        <button type="button" class="ui-btn primary" onclick="exitExamToStudy()">Back to Study</button>
+      </div>
     </div>
   </div>
 
@@ -785,11 +1059,15 @@
       <header class="toolbar">
         <div class="toolbar-left">
           <button type="button" class="ui-btn" id="menuToggleBtn" onclick="toggleSidebar()" title="Show or hide cards menu">☰ Cards</button>
-          <div class="segmented" role="tablist">
+          <div class="segmented" id="studyModeTabs" role="tablist">
             <button type="button" id="modeDiagramBtn" class="active-tab" onclick="setMode('diagram')">Whiteout Mode</button>
             <button type="button" id="modeCramBtn" onclick="setMode('cram')">Flashcards</button>
             <button type="button" id="shuffleCardBtn" onclick="shuffleCurrentCard()" title="Shuffle only the current card's flashcards">Shuffle Card</button>
+            <button type="button" id="shuffleAllBtn" onclick="shuffleAllCards()" title="Shuffle all cards in the active track">Shuffle All</button>
           </div>
+          <button type="button" class="ui-btn primary" id="openExamBtn" onclick="openExamModal(false)" title="Take a timed or untimed mock practical exam">📝 Trial Exam</button>
+          <span class="card-badge hidden" id="examHeaderBadge">Trial Exam</span>
+          <span class="exam-timer-pill hidden" id="examTimerPill">⏱ 00:00</span>
         </div>
         <div class="toolbar-right">
           <button type="button" class="ui-btn toggle-on" id="toggleBordersBtn" onclick="togglePureWhite()" title="Toggle dashed outlines vs pure whiteout">Pure Whiteout: ON</button>
@@ -797,7 +1075,9 @@
           <button type="button" class="ui-btn hidden" id="clearDrawBtn" onclick="clearDrawing()">Clear Ink</button>
           <button type="button" class="ui-btn" id="revealAllBtn" onclick="revealAllCurrent()">Reveal All</button>
           <button type="button" class="ui-btn" id="hideAllBtn" onclick="hideAllCurrent()">Hide All</button>
-          <button type="button" class="ui-btn desktop-only" onclick="window.print()" title="Print current card">Print</button>
+          <button type="button" class="ui-btn desktop-only" id="printBtn" onclick="window.print()" title="Print current card">Print</button>
+          <button type="button" class="ui-btn danger hidden" id="exitExamTopBtn" onclick="cancelActiveExam()">End Exam</button>
+          <button type="button" class="ui-btn success hidden" id="submitExamTopBtn" onclick="submitTrialExam()">Submit Exam</button>
         </div>
       </header>
 
@@ -842,6 +1122,19 @@
           <button type="button" class="ui-btn success" onclick="gradeCard(true)" title="Mark mastered & advance (1)">Got It</button>
           <button type="button" class="ui-btn warning" onclick="gradeCard(false)" title="Repeat later & advance (2)">Again</button>
           <button type="button" class="ui-btn danger" id="resetSecBtn" onclick="resetSectionMastery()" title="Reset mastery for active track">Reset</button>
+        </div>
+      </footer>
+
+      <!-- Trial Exam Footer -->
+      <footer class="footer-bar hidden" id="examFooter">
+        <div class="footer-left">
+          <span class="card-badge" id="examCounter">Exam Q 1 / 30</span>
+          <input id="examAnswerInput" class="fc-input" type="text" placeholder="Type your answer (or leave blank to self-grade) + Enter" />
+        </div>
+        <div class="footer-right">
+          <button type="button" class="ui-btn" id="examPrevBtn" onclick="stepExam(-1)">← Prev Q</button>
+          <button type="button" class="ui-btn" id="examFlagBtn" onclick="toggleExamFlag()">⚑ Flag</button>
+          <button type="button" class="ui-btn primary" id="examNextBtn" onclick="nextExamOrSubmit()">Save &amp; Next →</button>
         </div>
       </footer>
     </main>
@@ -960,11 +1253,23 @@
     let hideOthers = true;
     let missedOnly = false;
     let moveAlong = true;
-    let cardShuffled = false;
+    let shuffleMode = 'none'; // 'none' | 'card' | 'all'
     let showSpoilers = false;
     let hasStarted = false;
     let mastery = {};
     let stateUpdatedAt = 0;
+
+    // Trial Exam runtime state (kept isolated from saved study preferences)
+    let examConfig = { scopeKey: 'current', count: 30, timerMode: 'untimed', shuffled: true };
+    let examItems = [];
+    let examPos = 0;
+    let examTimerId = null;
+    let examStartedAt = 0;
+    let examFinishedAt = 0;
+    let examRemainSec = 0;
+    let examElapsedSec = 0;
+    let examReviewFilter = 'all';
+    let examPriorMode = 'diagram';
 
     const revealedSet = new Set();
     let cramQueue = [];
@@ -1054,7 +1359,7 @@
           hideOthers: hideOthers,
           missedOnly: missedOnly,
           moveAlong: moveAlong,
-          cardShuffled: cardShuffled,
+          shuffleMode: shuffleMode,
           showSpoilers: showSpoilers,
           hasStarted: hasStarted,
           cramPos: cramPos
@@ -1106,7 +1411,11 @@
       if (typeof p.hideOthers === 'boolean') hideOthers = p.hideOthers;
       if (typeof p.missedOnly === 'boolean') missedOnly = p.missedOnly;
       if (typeof p.moveAlong === 'boolean') moveAlong = p.moveAlong;
-      if (typeof p.cardShuffled === 'boolean') cardShuffled = p.cardShuffled;
+      if (p.shuffleMode === 'card' || p.shuffleMode === 'all' || p.shuffleMode === 'none') {
+        shuffleMode = p.shuffleMode;
+      } else if (typeof p.cardShuffled === 'boolean') {
+        shuffleMode = p.cardShuffled ? 'card' : 'none';
+      }
       if (typeof p.showSpoilers === 'boolean') showSpoilers = p.showSpoilers;
       if (typeof p.hasStarted === 'boolean') hasStarted = p.hasStarted;
       if (p.mode === 'diagram' || p.mode === 'cram') mode = p.mode;
@@ -1370,7 +1679,7 @@
       } else {
         sectionFilter = (subjInfo && subjInfo.sectionOrder[0]) || 'All';
       }
-      cardShuffled = false;
+      shuffleMode = 'none';
       renderSectionFilterButtons();
       const allowed = getFilteredIndices();
       if (allowed.length > 0) {
@@ -1385,7 +1694,7 @@
 
     function setSectionFilter(val) {
       sectionFilter = val;
-      cardShuffled = false;
+      shuffleMode = 'none';
       renderSectionFilterButtons();
       const allowed = getFilteredIndices();
       if (allowed.indexOf(currentSlideIdx) === -1 && allowed.length > 0) {
@@ -1516,7 +1825,9 @@
         : (slide.section + ' · #' + slide.itemNum + ' (' + posInSec + '/' + allowed.length + ')');
       document.getElementById('diagramPageBadge').textContent = badgeLabel;
 
-      const activeCard = (mode === 'cram' && cramQueue[cramPos]) ? cramQueue[cramPos] : null;
+      const activeCard = (mode === 'cram' && cramQueue[cramPos])
+        ? cramQueue[cramPos]
+        : (mode === 'exam' && examItems[examPos] ? examItems[examPos] : null);
 
       for (let bi = 0; bi < slide.boxes.length; bi++) {
         const b = slide.boxes[bi];
@@ -1524,7 +1835,7 @@
         btn.type = 'button';
         btn.className = 'occ-box';
         btn.setAttribute('aria-label', 'Occlusion ' + (bi + 1));
-        if (!pureWhite) btn.classList.add('show-outlines');
+        if (!pureWhite && mode !== 'exam') btn.classList.add('show-outlines');
 
         btn.style.left = ((b.x / slide.width) * 100) + '%';
         btn.style.top = ((b.y / slide.height) * 100) + '%';
@@ -1540,6 +1851,14 @@
               renderStage();
             };
           })(bi);
+        } else if (mode === 'exam') {
+          if (activeCard && activeCard.slideIdx === currentSlideIdx && activeCard.boxIdx === bi) {
+            btn.classList.add('cram-target');
+            btn.onclick = function() {
+              const inp = document.getElementById('examAnswerInput');
+              if (inp) inp.focus();
+            };
+          }
         } else if (activeCard && activeCard.slideIdx === currentSlideIdx && activeCard.boxIdx === bi) {
           btn.classList.add('cram-target');
           if (cramRevealed) btn.classList.add('revealed');
@@ -1552,12 +1871,37 @@
       }
     }
 
+    function shuffleInPlace(arr) {
+      for (let i = arr.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        const tmp = arr[i];
+        arr[i] = arr[j];
+        arr[j] = tmp;
+      }
+      return arr;
+    }
+
     function updateModeButtons() {
+      const inExam = mode === 'exam';
       document.getElementById('modeDiagramBtn').classList.toggle('active-tab', mode === 'diagram');
-      document.getElementById('modeCramBtn').classList.toggle('active-tab', mode === 'cram' && !cardShuffled);
-      document.getElementById('shuffleCardBtn').classList.toggle('active-tab', mode === 'cram' && cardShuffled);
+      document.getElementById('modeCramBtn').classList.toggle('active-tab', mode === 'cram' && shuffleMode === 'none');
+      document.getElementById('shuffleCardBtn').classList.toggle('active-tab', mode === 'cram' && shuffleMode === 'card');
+      document.getElementById('shuffleAllBtn').classList.toggle('active-tab', mode === 'cram' && shuffleMode === 'all');
+
+      document.getElementById('menuToggleBtn').classList.toggle('hidden', inExam);
+      document.getElementById('studyModeTabs').classList.toggle('hidden', inExam);
+      document.getElementById('openExamBtn').classList.toggle('hidden', inExam);
+      document.getElementById('toggleBordersBtn').classList.toggle('hidden', inExam);
+      document.getElementById('printBtn').classList.toggle('hidden', inExam);
+
+      document.getElementById('examHeaderBadge').classList.toggle('hidden', !inExam);
+      document.getElementById('examTimerPill').classList.toggle('hidden', !inExam);
+      document.getElementById('exitExamTopBtn').classList.toggle('hidden', !inExam);
+      document.getElementById('submitExamTopBtn').classList.toggle('hidden', !inExam);
+
       document.getElementById('diagramFooter').classList.toggle('hidden', mode !== 'diagram');
       document.getElementById('cramFooter').classList.toggle('hidden', mode !== 'cram');
+      document.getElementById('examFooter').classList.toggle('hidden', !inExam);
       document.getElementById('revealAllBtn').classList.toggle('hidden', mode !== 'diagram');
       document.getElementById('hideAllBtn').classList.toggle('hidden', mode !== 'diagram');
 
@@ -1566,13 +1910,21 @@
       maBtn.classList.toggle('toggle-on', moveAlong);
     }
 
+    function stopExamTimer() {
+      if (examTimerId) {
+        clearInterval(examTimerId);
+        examTimerId = null;
+      }
+    }
+
     function setMode(newMode) {
+      stopExamTimer();
       mode = newMode;
       if (mode === 'cram') {
-        cardShuffled = false;
+        shuffleMode = 'none';
         moveAlong = true;
       } else {
-        cardShuffled = false;
+        shuffleMode = 'none';
       }
       updateModeButtons();
       if (mode === 'cram') {
@@ -1584,17 +1936,30 @@
       }
     }
 
+    // Shuffle ONLY the current card you are using
     function shuffleCurrentCard() {
+      stopExamTimer();
       mode = 'cram';
-      cardShuffled = true;
+      shuffleMode = 'card';
       moveAlong = false;
+      updateModeButtons();
+      buildCramQueue();
+    }
+
+    // Shuffle ALL cards/questions in the active track
+    function shuffleAllCards() {
+      stopExamTimer();
+      mode = 'cram';
+      shuffleMode = 'all';
+      moveAlong = true;
       updateModeButtons();
       buildCramQueue();
     }
 
     function toggleMoveAlong() {
       moveAlong = !moveAlong;
-      if (moveAlong) cardShuffled = false;
+      if (moveAlong && shuffleMode === 'card') shuffleMode = 'none';
+      if (!moveAlong && shuffleMode === 'all') shuffleMode = 'none';
       updateModeButtons();
       buildCramQueue();
     }
@@ -1625,13 +1990,8 @@
         }
       }
 
-      if (cardShuffled && cramQueue.length > 1) {
-        for (let i = cramQueue.length - 1; i > 0; i--) {
-          const j = Math.floor(Math.random() * (i + 1));
-          const tmp = cramQueue[i];
-          cramQueue[i] = cramQueue[j];
-          cramQueue[j] = tmp;
-        }
+      if ((shuffleMode === 'card' || shuffleMode === 'all') && cramQueue.length > 1) {
+        shuffleInPlace(cramQueue);
       }
 
       cramPos = 0;
@@ -1664,7 +2024,9 @@
       }
       currentSlideIdx = card.slideIdx;
       const s = DECK[card.slideIdx];
-      const prefix = cardShuffled ? 'Shuffled Card ' : 'Q ';
+      const prefix = shuffleMode === 'card'
+        ? 'Shuffled Card '
+        : (shuffleMode === 'all' ? 'Shuffled All ' : 'Q ');
       const itemTag = s.subject === 'Anatomy' ? (s.section + ' #' + s.itemNum) : ('#' + s.itemNum);
       document.getElementById('cramCounter').textContent =
         prefix + (cramPos + 1) + ' / ' + cramQueue.length + ' • ' + itemTag;
@@ -1914,9 +2276,501 @@
       window.addEventListener('mouseup', endStroke);
     }
 
+    // --- Trial Exam Suite ---
+    function populateExamScopes(fromHub) {
+      const sel = document.getElementById('examScopeSelect');
+      sel.innerHTML = '';
+
+      function addOpt(value, label) {
+        const opt = document.createElement('option');
+        opt.value = value;
+        opt.textContent = label;
+        sel.appendChild(opt);
+      }
+
+      if (!fromHub) {
+        const curQs = getFilteredIndices().reduce(function(acc, idx) {
+          return acc + DECK[idx].boxes.length;
+        }, 0);
+        addOpt('current', 'Current Track: ' + activeSubject + ' — ' + sectionFilter + ' (' + curQs + ' Qs)');
+      }
+
+      let allQs = 0;
+      for (let i = 0; i < CATALOG.subjectOrder.length; i++) {
+        const subj = CATALOG.subjectOrder[i];
+        const info = CATALOG.subjectMap[subj];
+        allQs += info.questionCount;
+        addOpt('subj:' + subj, subj + ' — All (' + info.questionCount + ' Qs)');
+        for (let si = 0; si < info.sectionOrder.length; si++) {
+          const sec = info.sectionOrder[si];
+          const secObj = info.sections[sec];
+          addOpt('sec:' + subj + '::' + sec, subj + ' — ' + sec + ' (' + secObj.questionCount + ' Qs)');
+        }
+      }
+      if (CATALOG.subjectOrder.length > 1) {
+        addOpt('all', 'Combined — All Subjects (' + allQs + ' Qs)');
+      }
+      if (fromHub) {
+        sel.value = 'all';
+      }
+    }
+
+    function setGroupActive(groupId, activeBtn) {
+      const grp = document.getElementById(groupId);
+      if (!grp || !activeBtn) return;
+      const btns = grp.querySelectorAll('button');
+      for (let i = 0; i < btns.length; i++) {
+        btns[i].classList.toggle('active-opt', btns[i] === activeBtn);
+      }
+    }
+
+    function setExamCount(n, btn) {
+      examConfig.count = n;
+      setGroupActive('examCountOpts', btn);
+    }
+
+    function setExamTimerMode(tm, btn) {
+      examConfig.timerMode = tm;
+      setGroupActive('examTimerOpts', btn);
+    }
+
+    function setExamShuffled(val, btn) {
+      examConfig.shuffled = val;
+      setGroupActive('examOrderOpts', btn);
+    }
+
+    function openExamModal(fromHub) {
+      populateExamScopes(Boolean(fromHub));
+      document.getElementById('examSetupModal').classList.remove('hidden');
+    }
+
+    function closeExamModal() {
+      document.getElementById('examSetupModal').classList.add('hidden');
+    }
+
+    function collectExamPool(scopeKey) {
+      let indices = [];
+      if (scopeKey === 'current') {
+        indices = getFilteredIndices();
+      } else if (scopeKey === 'all') {
+        for (let i = 0; i < DECK.length; i++) indices.push(i);
+      } else if (scopeKey.indexOf('subj:') === 0) {
+        const subj = scopeKey.slice(5);
+        for (let i = 0; i < DECK.length; i++) {
+          if (DECK[i].subject === subj) indices.push(i);
+        }
+      } else if (scopeKey.indexOf('sec:') === 0) {
+        const parts = scopeKey.slice(4).split('::');
+        for (let i = 0; i < DECK.length; i++) {
+          if (DECK[i].subject === parts[0] && DECK[i].section === parts[1]) indices.push(i);
+        }
+      }
+
+      const pool = [];
+      for (let k = 0; k < indices.length; k++) {
+        const si = indices[k];
+        const s = DECK[si];
+        for (let bi = 0; bi < s.boxes.length; bi++) {
+          pool.push({
+            slideIdx: si,
+            boxIdx: bi,
+            typed: '',
+            flagged: false,
+            verdict: 'pending'
+          });
+        }
+      }
+      return pool;
+    }
+
+    function formatClock(sec) {
+      const s = Math.max(0, Math.floor(sec));
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return (m < 10 ? '0' : '') + m + ':' + (r < 10 ? '0' : '') + r;
+    }
+
+    function updateExamTimerUi() {
+      const pill = document.getElementById('examTimerPill');
+      if (!pill) return;
+      if (examConfig.timerMode === 'untimed') {
+        pill.classList.remove('urgent');
+        pill.textContent = '⏱ Elapsed ' + formatClock(examElapsedSec);
+      } else {
+        pill.textContent = '⏱ ' + formatClock(examRemainSec);
+        pill.classList.toggle('urgent', examRemainSec <= 5);
+      }
+    }
+
+    function startExamTicker() {
+      stopExamTimer();
+      examElapsedSec = 0;
+      if (examConfig.timerMode === 'per30') examRemainSec = 30;
+      else if (examConfig.timerMode === 'per60') examRemainSec = 60;
+      else if (examConfig.timerMode === 'total15') examRemainSec = 15 * 60;
+      else examRemainSec = 0;
+
+      updateExamTimerUi();
+      examTimerId = setInterval(function() {
+        if (mode !== 'exam') { stopExamTimer(); return; }
+        examElapsedSec++;
+        if (examConfig.timerMode === 'untimed') {
+          updateExamTimerUi();
+          return;
+        }
+        examRemainSec--;
+        updateExamTimerUi();
+        if (examRemainSec <= 0) {
+          if (examConfig.timerMode === 'per30' || examConfig.timerMode === 'per60') {
+            saveCurrentExamInput();
+            if (examPos + 1 >= examItems.length) {
+              submitTrialExam();
+            } else {
+              examPos++;
+              examRemainSec = examConfig.timerMode === 'per30' ? 30 : 60;
+              loadExamQuestion();
+            }
+          } else {
+            submitTrialExam();
+          }
+        }
+      }, 1000);
+    }
+
+    function startTrialExam() {
+      const scopeSel = document.getElementById('examScopeSelect');
+      examConfig.scopeKey = scopeSel ? scopeSel.value : 'current';
+      const pool = collectExamPool(examConfig.scopeKey);
+      if (!pool.length) return;
+
+      if (examConfig.shuffled) shuffleInPlace(pool);
+      const limit = Math.min(pool.length, examConfig.count || pool.length);
+      examItems = pool.slice(0, limit);
+      examPos = 0;
+      examStartedAt = Date.now();
+      examPriorMode = mode === 'exam' ? 'diagram' : mode;
+      hasStarted = true;
+
+      closeExamModal();
+      closeHub();
+      toggleSidebar(true);
+
+      mode = 'exam';
+      const scopeText = scopeSel && scopeSel.selectedIndex >= 0
+        ? scopeSel.options[scopeSel.selectedIndex].textContent.replace(/\s*\(\d+ Qs\)$/, '')
+        : 'Trial Exam';
+      document.getElementById('examHeaderBadge').textContent = '📝 ' + scopeText;
+      updateModeButtons();
+      startExamTicker();
+      loadExamQuestion();
+    }
+
+    function saveCurrentExamInput() {
+      if (!examItems[examPos]) return;
+      const inp = document.getElementById('examAnswerInput');
+      if (inp) examItems[examPos].typed = inp.value.trim();
+    }
+
+    function loadExamQuestion() {
+      const item = examItems[examPos];
+      if (!item) return;
+      if (currentSlideIdx !== item.slideIdx) {
+        clearDrawing();
+      }
+      currentSlideIdx = item.slideIdx;
+      const s = DECK[item.slideIdx];
+      const itemTag = s.subject === 'Anatomy' ? (s.section + ' #' + s.itemNum) : ('#' + s.itemNum);
+      document.getElementById('examCounter').textContent =
+        'Exam Q ' + (examPos + 1) + ' / ' + examItems.length + ' • ' + itemTag;
+
+      const inp = document.getElementById('examAnswerInput');
+      if (inp) inp.value = item.typed || '';
+
+      const flagBtn = document.getElementById('examFlagBtn');
+      flagBtn.classList.toggle('warning', Boolean(item.flagged));
+      flagBtn.textContent = item.flagged ? '⚑ Flagged' : '⚑ Flag';
+
+      const prevBtn = document.getElementById('examPrevBtn');
+      prevBtn.disabled = examPos === 0;
+
+      const nextBtn = document.getElementById('examNextBtn');
+      nextBtn.textContent = (examPos + 1 >= examItems.length) ? 'Finish Exam ✓' : 'Save & Next →';
+
+      if (examConfig.timerMode === 'per30') examRemainSec = 30;
+      else if (examConfig.timerMode === 'per60') examRemainSec = 60;
+      updateExamTimerUi();
+
+      renderStage();
+    }
+
+    function stepExam(delta) {
+      saveCurrentExamInput();
+      const target = examPos + delta;
+      if (target < 0 || target >= examItems.length) return;
+      examPos = target;
+      loadExamQuestion();
+    }
+
+    function nextExamOrSubmit() {
+      saveCurrentExamInput();
+      if (examPos + 1 >= examItems.length) {
+        submitTrialExam();
+      } else {
+        examPos++;
+        loadExamQuestion();
+      }
+    }
+
+    function toggleExamFlag() {
+      if (!examItems[examPos]) return;
+      examItems[examPos].flagged = !examItems[examPos].flagged;
+      loadExamQuestion();
+    }
+
+    function normalizeAnswerText(str) {
+      return String(str || '')
+        .toLowerCase()
+        .replace(/^[a-z0-9]{1,2}[\.)\:\-]\s+/i, '')
+        .replace(/[^a-z0-9\s]/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    function evaluateTypedAnswer(typed, official) {
+      const tNorm = normalizeAnswerText(typed);
+      if (!tNorm) return 'pending';
+      const oNorm = normalizeAnswerText(official);
+      if (!oNorm) return 'pending';
+      if (tNorm === oNorm) return 'correct';
+      if (tNorm.length >= 4 && (oNorm.indexOf(tNorm) !== -1 || tNorm.indexOf(oNorm) !== -1)) {
+        return 'correct';
+      }
+      const oWords = oNorm.split(' ').filter(function(w) { return w.length >= 3; });
+      const tWords = new Set(tNorm.split(' '));
+      if (oWords.length > 0) {
+        let hits = 0;
+        for (let i = 0; i < oWords.length; i++) {
+          if (tWords.has(oWords[i])) hits++;
+        }
+        if ((hits / oWords.length) >= 0.75) return 'correct';
+      }
+      return 'wrong';
+    }
+
+    function submitTrialExam() {
+      saveCurrentExamInput();
+      stopExamTimer();
+      examFinishedAt = Date.now();
+
+      for (let i = 0; i < examItems.length; i++) {
+        const it = examItems[i];
+        const official = DECK[it.slideIdx].boxes[it.boxIdx].label;
+        it.verdict = evaluateTypedAnswer(it.typed, official);
+      }
+      examReviewFilter = 'all';
+      const filterBtns = document.querySelectorAll('#examReviewFilterBar button');
+      for (let i = 0; i < filterBtns.length; i++) {
+        filterBtns[i].classList.toggle('active-opt', i === 0);
+      }
+      renderExamResults();
+      document.getElementById('examResultsModal').classList.remove('hidden');
+    }
+
+    function setExamReviewFilter(val, btn) {
+      examReviewFilter = val;
+      setGroupActive('examReviewFilterBar', btn);
+      renderExamResults();
+    }
+
+    function setExamItemVerdict(idx, verdict) {
+      if (!examItems[idx]) return;
+      examItems[idx].verdict = verdict;
+      renderExamResults();
+    }
+
+    function renderExamResults() {
+      let correctCnt = 0, wrongCnt = 0, pendingCnt = 0, flaggedCnt = 0, typedCnt = 0;
+      for (let i = 0; i < examItems.length; i++) {
+        const it = examItems[i];
+        if (it.verdict === 'correct') correctCnt++;
+        else if (it.verdict === 'wrong') wrongCnt++;
+        else pendingCnt++;
+        if (it.flagged) flaggedCnt++;
+        if (it.typed) typedCnt++;
+      }
+
+      const total = examItems.length || 1;
+      const pct = Math.round((correctCnt / total) * 100);
+      const secs = Math.max(1, Math.round((examFinishedAt - examStartedAt) / 1000));
+
+      document.getElementById('examSummaryGrid').innerHTML =
+        '<div class="exam-stat-box"><div class="lbl">Score</div><div class="val">' + correctCnt + ' / ' + examItems.length + ' (' + pct + '%)</div></div>' +
+        '<div class="exam-stat-box"><div class="lbl">Wrong / Unchecked</div><div class="val">' + (wrongCnt + pendingCnt) + '</div></div>' +
+        '<div class="exam-stat-box"><div class="lbl">Time Taken</div><div class="val">' + formatClock(secs) + '</div></div>' +
+        '<div class="exam-stat-box"><div class="lbl">Typed / Flagged</div><div class="val">' + typedCnt + ' / ' + flaggedCnt + '</div></div>';
+
+      const list = document.getElementById('examReviewList');
+      list.innerHTML = '';
+
+      for (let i = 0; i < examItems.length; i++) {
+        const it = examItems[i];
+        if (examReviewFilter === 'missed' && it.verdict === 'correct') continue;
+        if (examReviewFilter === 'correct' && it.verdict !== 'correct') continue;
+        if (examReviewFilter === 'flagged' && !it.flagged) continue;
+
+        const s = DECK[it.slideIdx];
+        const official = s.boxes[it.boxIdx].label;
+        const itemTag = s.subject === 'Anatomy' ? (s.section + ' · Slide ' + s.itemNum) : (s.section + ' · #' + s.itemNum);
+        const vClass = it.verdict === 'correct' ? 'verdict-ok' : (it.verdict === 'wrong' ? 'verdict-bad' : 'verdict-pending');
+        const vText = it.verdict === 'correct' ? '✓ Correct' : (it.verdict === 'wrong' ? '✕ Missed' : 'Needs Check');
+
+        const row = document.createElement('div');
+        row.className = 'exam-review-item';
+        const top = document.createElement('div');
+        top.className = 'exam-review-top';
+        top.innerHTML =
+          '<span>Q' + (i + 1) + ' • ' + itemTag + (it.flagged ? ' ⚑' : '') + '</span>' +
+          '<span class="verdict-pill ' + vClass + '">' + vText + '</span>';
+
+        const ansRow = document.createElement('div');
+        ansRow.className = 'exam-ans-row';
+        const safeTyped = it.typed
+          ? it.typed.replace(/&/g, '&amp;').replace(/</g, '&lt;')
+          : '<em>Blank / Mental Recall</em>';
+        ansRow.innerHTML =
+          '<div class="exam-ans-box"><small>Official Answer</small><strong>' + official + '</strong></div>' +
+          '<div class="exam-ans-box"><small>Your Answer</small><span>' + safeTyped + '</span></div>';
+
+        const actions = document.createElement('div');
+        actions.className = 'exam-review-actions';
+
+        const btnOk = document.createElement('button');
+        btnOk.type = 'button';
+        btnOk.className = 'ui-btn mini' + (it.verdict === 'correct' ? ' success' : '');
+        btnOk.textContent = '✓ Correct';
+        btnOk.onclick = (function(idx) {
+          return function() { setExamItemVerdict(idx, 'correct'); };
+        })(i);
+
+        const btnBad = document.createElement('button');
+        btnBad.type = 'button';
+        btnBad.className = 'ui-btn mini' + (it.verdict === 'wrong' ? ' danger' : '');
+        btnBad.textContent = '✕ Missed';
+        btnBad.onclick = (function(idx) {
+          return function() { setExamItemVerdict(idx, 'wrong'); };
+        })(i);
+
+        const btnOpen = document.createElement('button');
+        btnOpen.type = 'button';
+        btnOpen.className = 'ui-btn mini';
+        btnOpen.textContent = 'Open Slide';
+        btnOpen.onclick = (function(idx) {
+          return function() { inspectExamQuestion(idx); };
+        })(i);
+
+        actions.appendChild(btnOk);
+        actions.appendChild(btnBad);
+        actions.appendChild(btnOpen);
+
+        row.appendChild(top);
+        row.appendChild(ansRow);
+        row.appendChild(actions);
+        list.appendChild(row);
+      }
+
+      if (!list.children.length) {
+        list.innerHTML = '<div class="hint-text">No questions match this filter.</div>';
+      }
+
+      const saveBtn = document.getElementById('applyExamCacheBtn');
+      saveBtn.textContent = 'Save Score to Cache';
+    }
+
+    function applyExamToMastery() {
+      for (let i = 0; i < examItems.length; i++) {
+        const it = examItems[i];
+        const key = DECK[it.slideIdx].uid + '_' + it.boxIdx;
+        if (it.verdict === 'correct') mastery[key] = 'mastered';
+        else if (it.verdict === 'wrong') mastery[key] = 'missed';
+      }
+      saveMastery();
+      document.getElementById('applyExamCacheBtn').textContent = '✓ Saved to Cache';
+    }
+
+    function practiceExamWrong() {
+      const wrongQueue = [];
+      for (let i = 0; i < examItems.length; i++) {
+        const it = examItems[i];
+        if (it.verdict !== 'correct') {
+          wrongQueue.push({ slideIdx: it.slideIdx, boxIdx: it.boxIdx });
+        }
+      }
+      if (!wrongQueue.length) {
+        document.getElementById('practiceExamWrongBtn').textContent = 'All Correct!';
+        return;
+      }
+      document.getElementById('examResultsModal').classList.add('hidden');
+      stopExamTimer();
+      mode = 'cram';
+      shuffleMode = 'none';
+      moveAlong = true;
+      updateModeButtons();
+      cramQueue = wrongQueue;
+      cramPos = 0;
+      cramRevealed = false;
+      loadCramCard();
+    }
+
+    function inspectExamQuestion(idx) {
+      const it = examItems[idx];
+      if (!it) return;
+      document.getElementById('examResultsModal').classList.add('hidden');
+      stopExamTimer();
+      const s = DECK[it.slideIdx];
+      activeSubject = s.subject;
+      sectionFilter = 'All';
+      renderSectionFilterButtons();
+      mode = 'diagram';
+      shuffleMode = 'none';
+      updateModeButtons();
+      selectSlide(it.slideIdx);
+      revealedSet.add(it.boxIdx);
+      renderStage();
+    }
+
+    function closeResultsOpenSetup() {
+      document.getElementById('examResultsModal').classList.add('hidden');
+      openExamModal(false);
+    }
+
+    function exitExamToStudy() {
+      document.getElementById('examResultsModal').classList.add('hidden');
+      setMode(examPriorMode === 'cram' ? 'cram' : 'diagram');
+    }
+
+    function cancelActiveExam() {
+      stopExamTimer();
+      setMode(examPriorMode === 'cram' ? 'cram' : 'diagram');
+    }
+
     // Keyboard shortcuts
     window.addEventListener('keydown', function(e) {
       if (!subjectHub.classList.contains('hidden')) return;
+      if (!document.getElementById('examSetupModal').classList.contains('hidden')) return;
+      if (!document.getElementById('examResultsModal').classList.contains('hidden')) return;
+      if (mode === 'exam') {
+        const ansEl = document.getElementById('examAnswerInput');
+        if (document.activeElement === ansEl) {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            nextExamOrSubmit();
+          }
+          return;
+        }
+        if (e.key === 'ArrowRight') nextExamOrSubmit();
+        else if (e.key === 'ArrowLeft') stepExam(-1);
+        return;
+      }
       if (document.activeElement === typeGuess) {
         if (e.key === 'Enter') {
           e.preventDefault();
@@ -1936,8 +2790,10 @@
       }
     });
 
-    // Save before tab close/reload on mobile & desktop
-    window.addEventListener('pagehide', function() { persistState(); });
+    // Save before tab close/reload on mobile & desktop (skip saving temporary exam mode)
+    window.addEventListener('pagehide', function() {
+      if (mode !== 'exam') persistState();
+    });
 
     // Boot
     renderHub();
